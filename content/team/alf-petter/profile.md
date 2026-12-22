@@ -1,8 +1,8 @@
 ---
 name: Alf Petter
-role: Engineer (MSc) · Strategy
-role_no: Sivilingeniør · Strategi
-bio: Engineer (MSc) with years of hands-on 3D-printing experience. Leads Brokkr's direction and client strategy.
-bio_no: Sivilingeniør med lang praktisk erfaring med 3D-print. Leder Brokkrs retning og kundestrategi.
+role: Multidisciplinary Artist · Design Lead
+role_no: Multikunstner · Designansvarlig
+bio: The main creative force at Brokkr. An engineer by training with an urge to make things, he leads design from first idea to finished piece.
+bio_no: Den kreative drivkraften i Brokkr. Utdannet sivilingeniør med trang til å skape. Leder designarbeidet fra første idé til ferdig produkt.
 order: 1
 ---
